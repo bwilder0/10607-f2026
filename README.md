@@ -42,7 +42,7 @@ This course provides a place for students to practice the necessary computationa
 | 5    | Fri: Nov 20  | Recitation [[Problems]](/files/recitation5.pdf) [[Solutions]](/files/recitation5_solns.pdf) ||
 | 6    | Mon: Nov 23  |Graphs [[Slides]](files/lecture_11.pptx) [[Reference (9.2-6)]](http://infolab.stanford.edu/~ullman/focs/ch09.pdf )  ||
 | 6    | Wed: Nov 25 | No class||
-| 6    | Fri: Nov 27  | No recitation|Homework 5+6 due Sunday|
+| 6    | Fri: Nov 27  | No recitation|[Homework 5+6](files/hw_5-6.pdf) due Sunday|
 | 7    | Mon: Nov 30  | Optimization  [[Slides]](files/lecture_12.pptx)    ||
 | 7    | Wed: Dec 2  | Optimization   [[Slides]](files/lecture_13.pptx) [[Notes on search]](files/notes_search.pdf)||
 | 7    | Fri: Dec 4  | __Quiz 3__ [[Practice Problems]](/files/quiz3_practice_problems.pdf) [[Solutions]](/files/quiz3_practice_problems_solns.pdf) |Homework 7 and Homework 7 Programming due Sunday|
